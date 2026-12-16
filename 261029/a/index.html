@@ -32,4 +32,6 @@ const t=document.getElementById('t'),d=[...document.querySelectorAll('.dot')];
 t.addEventListener('scroll',()=>{const i=Math.round(t.scrollLeft/t.clientWidth);d.forEach((x,j)=>x.classList.toggle('on',j===i))},{passive:true});
 d.forEach((x,j)=>x.addEventListener('click',()=>t.scrollTo({left:j*t.clientWidth,behavior:'smooth'})));
 </script>
-</main></body></html>
+</main>
+<script data-goatcounter="https://jeju-inst.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
